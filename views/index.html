@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdotaPet — Encontre Seu Novo Melhor Amigo</title>
+  <meta name="description" content="Plataforma gratuita de adoção de animais de rua. Encontre seu companheiro e mude uma vida." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar"></nav>
+
+  <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+  <section class="hero">
+
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        Adoção responsável · 100% gratuito
+      </div>
+
+      <h1 class="hero-title">
+        Encontre seu<br />
+        novo Melhor  <span class="accent">Amigo</span><br />
+      </h1>
+
+      <p class="hero-body">
+        Conectamos animais de rua com famílias amorosas. Cada adoção é uma história de amor — e a próxima pode ser a sua.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#animais" class="btn btn-dark btn-lg">🐾 Adotar Agora</a>
+        <a href="#animais" class="btn-video">
+          <span class="btn-video-icon">▶</span>
+          Nossos Animais
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <span class="hero-stat-num" id="animals-count">—</span>
+          <span class="hero-stat-label">Disponíveis</span>
+        </div>
+        <div>
+          <span class="hero-stat-num" id="adopted-count">—</span>
+          <span class="hero-stat-label">Adotados</span>
+        </div>
+        <div>
+          <span class="hero-stat-num">❤️</span>
+          <span class="hero-stat-label">Com amor</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero photo (hidden on mobile) -->
+    <div class="hero-right">
+      <div class="hero-badge-float">
+        <span class="hero-badge-float-num">🐾</span>
+        <span class="hero-badge-float-text">Adote hoje</span>
+      </div>
+
+      <div class="hero-photo-frame">
+        <img
+          id="hero-img"
+          src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&auto=format&fit=crop&q=80"
+          alt="Gato fofo esperando adoção"
+          onerror="this.classList.add('errored')"
+        />
+        <!-- CSS fallback if image fails -->
+        <div class="img-fallback">
+          <span>🐱</span>
+        </div>
+      </div>
+
+      <div class="hero-float-card">
+        <div class="hero-float-label">Recentemente adotados</div>
+        <div class="hero-float-avatars">
+          <div class="hero-float-avatar">🐶</div>
+          <div class="hero-float-avatar">🐱</div>
+          <div class="hero-float-avatar">🐇</div>
+          <div class="hero-float-avatar" style="background:var(--bg2);border:2px solid var(--border);color:var(--ink3);font-size:.65rem;font-weight:700;">+</div>
+        </div>
+        <div class="hero-float-text">Muitas histórias</div>
+        <div class="hero-float-sub">de lares felizes 🏠</div>
+      </div>
+
+      <span class="hero-paw hero-paw-1">🐾</span>
+      <span class="hero-paw hero-paw-2">🐾</span>
+    </div>
+  </section>
+
+  <!-- ═══ ANTES & DEPOIS ══════════════════════════════════════ -->
+  <div class="ba-outer">
+    <div class="ba-section">
+      <div class="ba-top">
+        <div>
+          <p class="ba-top-eyebrow">A transformação</p>
+          <h2 class="ba-top-title">Como a adoção <span class="accent">muda tudo</span></h2>
+          <p class="ba-top-sub">Veja a diferença que um lar amoroso faz na vida de um animal.</p>
+        </div>
+        <a href="/register" class="btn btn-blue" id="ba-cta">Quero Ajudar</a>
+      </div>
+
+      <div class="ba-panels">
+        <!-- Antes -->
+        <div class="ba-panel ba-panel-before">
+          <span class="ba-panel-tag before">⬤ &nbsp;Antes da adoção</span>
+          <h3 class="ba-panel-title">Vida nas ruas</h3>
+          <p class="ba-panel-body">Sem abrigo, comida ou carinho. Cada dia é uma batalha pela sobrevivência.</p>
+          <div class="ba-traits">
+            <div class="ba-trait"><div class="ba-trait-icon">🌧️</div>Expostos à chuva, frio e calor</div>
+            <div class="ba-trait"><div class="ba-trait-icon">🍽️</div>Sem alimentação garantida</div>
+            <div class="ba-trait"><div class="ba-trait-icon">💊</div>Sem cuidados veterinários</div>
+            <div class="ba-trait"><div class="ba-trait-icon">💔</div>Carentes de afeto e companhia</div>
+          </div>
+          <div class="ba-img-strip">
+            <img
+              src="/images/gato-de-rua.jpg"
+              alt="Animal nas ruas antes da adoção"
+              onerror="this.style.display='none'"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Depois -->
+        <div class="ba-panel ba-panel-after">
+          <span class="ba-panel-tag after">✓ &nbsp;Depois da adoção</span>
+          <h3 class="ba-panel-title">Um lar cheio de amor</h3>
+          <p class="ba-panel-body">Com uma família amorosa, o animal floresce e retribui com lealdade infinita.</p>
+          <div class="ba-traits">
+            <div class="ba-trait"><div class="ba-trait-icon">🏠</div>Abrigo seguro todo dia</div>
+            <div class="ba-trait"><div class="ba-trait-icon">🥣</div>Alimentação saudável e regular</div>
+            <div class="ba-trait"><div class="ba-trait-icon">🩺</div>Acompanhamento veterinário</div>
+            <div class="ba-trait"><div class="ba-trait-icon">🎾</div>Amor e brincadeiras diárias</div>
+          </div>
+          <div class="ba-img-strip">
+            <img
+              src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&auto=format&fit=crop&q=80"
+              alt="Animal feliz após adoção"
+              onerror="this.style.display='none'"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ ANIMAIS DISPONÍVEIS ════════════════════════════════ -->
+  <section class="section" id="animais">
+    <div class="section-inner">
+      <div class="section-header">
+        <div>
+          <span class="section-label">🐾 Disponíveis agora</span>
+          <h2 class="section-title">Esperando por <span class="accent">você</span></h2>
+        </div>
+        <a href="/cadastrar-animal" class="btn btn-blue" id="section-cta">+ Cadastrar Animal</a>
+      </div>
+      <div class="animals-grid" id="animals-grid"></div>
+    </div>
+  </section>
+
+  <!-- ═══ HISTÓRIAS DE ADOÇÃO ════════════════════════════════ -->
+  <section class="adopted-section" id="historias">
+    <div class="section-inner">
+      <div class="section-header">
+        <div>
+          <span class="section-label">❤️ Histórias reais</span>
+          <h2 class="section-title">Adotados com <span class="accent">amor</span></h2>
+        </div>
+      </div>
+      <div class="adopted-grid" id="adopted-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-text">Feito com <span>♥</span> para os animais de rua · AdotaPet © 2025</p>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

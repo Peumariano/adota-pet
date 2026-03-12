@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus Animais — AdotaPet</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+  <section class="section" style="padding-top:48px;">
+    <div class="section-inner">
+      <div class="section-header">
+        <div>
+          <div class="section-label">🐾 Painel</div>
+          <h2 class="section-title">Meus <em>Animais</em></h2>
+        </div>
+        <a href="/cadastrar-animal" class="btn btn-dark">+ Cadastrar Animal</a>
+      </div>
+      <div class="my-animals-stats">
+        <div class="my-stat">
+          <span class="my-stat-icon">🐾</span>
+          <div>
+            <span class="my-stat-num" id="my-total">—</span>
+            <span class="my-stat-label">Cadastrados por você</span>
+          </div>
+        </div>
+        <div class="my-stat">
+          <span class="my-stat-icon">❤️</span>
+          <div>
+            <span class="my-stat-num">∞</span>
+            <span class="my-stat-label">Vidas que podem mudar</span>
+          </div>
+        </div>
+      </div>
+      <div class="my-animals-grid" id="my-animals-grid"></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p class="footer-text">Feito com <span>♥</span> para os animais de rua · AdotaPet © 2025</p>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

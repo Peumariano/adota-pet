@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criar conta — AdotaPet</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-logo-mark">🐾</div>
+        <h1 class="auth-title">Criar sua conta</h1>
+        <p class="auth-subtitle">Cadastre-se e ajude um animal a encontrar um lar</p>
+      </div>
+      <form id="register-form" autocomplete="off">
+        <div class="form-group">
+          <label class="form-label" for="name">Nome completo</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Seu nome completo" required minlength="2" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="phone">
+            WhatsApp
+            <span style="font-weight:400;color:var(--ink-muted)"> — para contato de adoção</span>
+          </label>
+          <input class="form-input" type="tel" id="phone" name="phone" placeholder="5511999999999 (com DDI)" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="password">Senha</label>
+            <input class="form-input" type="password" id="password" name="password" placeholder="Mín. 6 caracteres" required minlength="6" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="confirmPassword">Confirmar</label>
+            <input class="form-input" type="password" id="confirmPassword" name="confirmPassword" placeholder="Repita" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-dark btn-full">Criar conta gratuita</button>
+      </form>
+      <div class="auth-footer">Já tem uma conta? <a href="/login">Entrar</a></div>
+    </div>
+  </main>
+  <script src="/js/main.js"></script>
+</body>
+</html>

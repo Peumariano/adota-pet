@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — AdotaPet</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-logo-mark">🐾</div>
+        <h1 class="auth-title">Bem-vindo de volta</h1>
+        <p class="auth-subtitle">Entre na sua conta para continuar ajudando</p>
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="seu@email.com" required autofocus />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="password">Senha</label>
+          <input class="form-input" type="password" id="password" name="password" placeholder="Sua senha" required />
+        </div>
+        <button type="submit" class="btn btn-dark btn-full" style="margin-top:8px;">Entrar na conta</button>
+      </form>
+      <div class="form-divider"><span>ou</span></div>
+      <a href="/register" class="btn btn-outline btn-full" style="text-align:center;">Criar nova conta</a>
+      <div class="auth-footer" style="margin-top:16px;">Ao entrar você concorda com nossos termos de uso.</div>
+    </div>
+  </main>
+  <script src="/js/main.js"></script>
+</body>
+</html>
